@@ -23,6 +23,7 @@ description: 查看 Obsidian 知识库结构、定位和导航笔记。用于理
 ## 命名与约定
 
 - 日报文件名：`YYYY-MM-DD.md`（`01_Daily/YYYY-MM/`）
+- 日报结构：完成事项 → 关键决策 → 遗留待办 → **🤖 Agent 上下文**（最下面；决策记录、代码与提交、环境与访问、资料索引、当天交接文档全文快照）。这一节保证 Agent 上下文与决策不丢，次日 `/start-my-day` 读它恢复上下文；绝不写密码、AppKey / AppSecret、令牌、私钥内容、服务器 IP、客户个人信息
 - 周报文件名：`YYYY-WXX.md`（`02_Reports/周报/YYYY/`）
 - 月报文件名：`YYYY-MM.md`（`02_Reports/月报/YYYY/`）
 - 所有 note 带 frontmatter：`title` / `created` / `tags`。`tags` 里**恰好 1 个** `type/`，按所在目录取 `type/daily` / `type/weekly` / `type/monthly` / `type/meeting` / `type/knowledge` / `type/project` / `type/moc` / `type/inbox`（旧写法 `type/知识捕获` 已废弃）
