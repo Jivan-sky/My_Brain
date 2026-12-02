@@ -86,6 +86,8 @@ cd mybrain
 
 > 仓库里的 skill 用 `{{VAULT_PATH}}` 占位，是为了不把个人路径硬编码进开源仓库。`install.sh` 在安装时完成替换。
 
+> **重跑 `install.sh` 前先查规则是否重复（给 agent 的提示）**：`install.sh` 每次都会把 `brain-capture.md` 装到 `~/.claude/rules/common/`，不检查别处是否已有。如果你已经把这条规则并进了全局守则（例如 `CLAUDE.md` 或它 `@` 引用的 `AGENTS.md` 里含 `mybrain:brain-capture:start` 标记段），重跑后 agent 会读到两份同样的规则。处理：重跑后删掉 `~/.claude/rules/common/brain-capture.md`，规则只保留守则里那一份；规则内容改了，按标记段同步到守则。
+
 ### 用法
 
 装上之后直接对 agent 说人话，或显式调用：
